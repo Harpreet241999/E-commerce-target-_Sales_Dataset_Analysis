@@ -1,4 +1,4 @@
-E-Commerce Data Analysis Using MySQL
+E-Commerce Data Analysis Using MySQL (Kaggel Dataset - https://www.kaggle.com/datasets/narendrabariha/e-commerce-target-sales-dataset?select=customers.csv)
  Project Overview
 This project focuses on analyzing an end-to-end e-commerce dataset using MySQL to uncover insights across customer behavior, payment trends, order performance, and operational efficiency.
 The primary goal was to clean, structure, and analyze data across multiple tables — including customers, orders, payments, sellers, and products — to support business decisions around sales performance, payment reconciliation, and delivery timelines.

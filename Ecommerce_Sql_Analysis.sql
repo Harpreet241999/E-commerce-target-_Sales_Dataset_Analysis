@@ -174,7 +174,7 @@ SELECT
     SUM(payment_value) AS Total_Payment_Received
 FROM a
 GROUP BY YEAR(order_purchase_timestamp);
---  Total Sales: ₹16,184,784 | Payments Received: ₹19,858,571 (Unearned Revenue Present)
+--  Total Sales: $16,184,784 | Payments Received: $19,858,571 (Unearned Revenue Present)
 
 -- Reconciliation analysis by order_id
 WITH b AS (
@@ -195,7 +195,7 @@ WITH b AS (
     SELECT * FROM a WHERE Reconciled <> 'yes'
 )
 SELECT ROUND(SUM(Reconciled),2) AS Reconciliation_Difference FROM b;
---  Reconciliation Difference: ₹3,673,781.44 — flagged for finance review
+--  Reconciliation Difference: $3,673,781.44 — flagged for finance review
 
 -- =============================================================================================
 --  SECTION 6:  PIPELINE AND LOST SALES ANALYSIS
@@ -220,7 +220,7 @@ SELECT year,
        SUM(total_payment) AS Unearned_Revenue
 FROM a 
 GROUP BY year ORDER BY year DESC;
--- Pipeline Sales: ₹2,767,198.52 | Unearned Revenue: ₹298,519.31
+-- Pipeline Sales: $2,767,198.52 
 
 
 -- Lost Sales
@@ -242,7 +242,7 @@ SELECT year,
        SUM(total_payment) AS Total_Refund
 FROM a 
 GROUP BY year ORDER BY year DESC;
---  Sales Lost: ₹1,14,704
+--  Sales Lost: $1,14,704
 
 -- =============================================================================================
 -- SECTION 7:  DELIVERY PERFORMANCE ANALYSIS
